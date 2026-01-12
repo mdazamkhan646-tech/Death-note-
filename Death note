@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Death Note - Season 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url('https://drive.google.com/uc?export=view&id=1QrT8oc5AHHFs7W77J5NGmTKB-nkWvTW4') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: rgba(0,0,0,0.7);
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .episode {
+            background-color: rgba(0,0,0,0.6);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #444;
+        }
+
+        .episode a {
+            color: #ff3333;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .episode a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>Death Note - Season 1</header>
+
+<div class="container">
+    <div class="episode">
+        <h2>Episode 1</h2>
+        <a href="https://vidbunker.in/watch/VXZJUgXiK" target="_blank">Watch Episode 1</a>
+    </div>
+
+    <div class="episode">
+        <h2>Episode 2</h2>
+        <a href="https://vidbunker.in/watch/YLjtihbSV" target="_blank">Watch Episode 2</a>
+    </div>
+
+    <div class="episode">
+        <h2>Episode 3</h2>
+        <a href="https://vidbunker.in/watch/BJLgIMMzD" target="_blank">Watch Episode 3</a>
+    </div>
+</div>
+
+</body>
+</html>
